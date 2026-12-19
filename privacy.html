@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Junot privacy policy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+<a href="./" class="mark" aria-label="Junot home" style="text-decoration:none">J</a>
+<h1>Privacy policy</h1>
+<p class="muted">Last updated 19 December 2026</p>
+
+<p>Junot is a personal assistant used only by its developer. No one else can sign in to it, and it holds no other
+person's account. This policy describes what Junot does with the data it can reach.</p>
+
+<h2>What Junot can access</h2>
+<p>With the developer's permission, given on Google's consent screen, Junot uses these Google scopes:</p>
+<ul>
+  <li><strong>Google Calendar</strong> (<code>calendar.events</code>): to list events and to add, move or delete them
+      when asked.</li>
+  <li><strong>Gmail</strong> (<code>gmail.readonly</code>): to read messages in order to answer questions about them.
+      Junot cannot send, delete or change mail.</li>
+  <li><strong>Google Tasks</strong> (<code>tasks</code>): to list, add, update, complete and delete to-do items.</li>
+</ul>
+
+<h2>How the data is used</h2>
+<p>Data from these services is used only to answer the developer's own requests, at the moment they are made. It is
+not used for advertising and not sold, and Junot does not use it to train AI models.</p>
+<p>To write a reply, the request and the data needed to answer it are sent to Google's Gemini API, which produces the
+reply. Google handles that data under the Gemini API terms. Nothing else receives it.</p>
+
+<h2>Where data is kept</h2>
+<ul>
+  <li>Conversations, notes and reminders are stored on a private server in the developer's own Google Cloud project.
+      Snapshots of that server are kept for 14 days as backups.</li>
+  <li>Calendar events, mail and tasks are not copied in bulk. Only what appears in a conversation is kept, as part of
+      that conversation.</li>
+  <li>The sign-in that lets Junot reach Google is stored in Google Cloud Secret Manager in the same project.</li>
+</ul>
+
+<h2>Sharing</h2>
+<p>Data is not shared with anyone. It passes only through the services Junot runs on: Google Cloud, the Gemini API,
+Firebase Cloud Messaging (for reminder notifications) and, when the developer uses it, Telegram.</p>
+
+<h2>Removing access</h2>
+<p>Junot's access can be removed at any time from <a href="https://myaccount.google.com/permissions">Google Account
+&rarr; Third-party connections</a>. Conversations can be deleted from Junot itself.</p>
+
+<h2>Google API Services User Data Policy</h2>
+<p>Junot's use of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+including the Limited Use requirements.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy can be raised as an issue at
+<a href="https://github.com/Airborne101st/junot-site/issues">github.com/Airborne101st/junot-site</a>.</p>
+
+<footer><a href="./">Junot</a></footer>
+</main></body>
+</html>
